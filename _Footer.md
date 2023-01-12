@@ -1,1 +1,1 @@
-[[Return to Wiki Home Page|wiki]]
+[[Return to Wiki Home Page|wiki.git]]
