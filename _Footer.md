@@ -1,1 +1,1 @@
-[[Link Text|WikiPage]]
+[[Return to Wiki Home Page|wiki]]
