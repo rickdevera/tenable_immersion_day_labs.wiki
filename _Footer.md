@@ -1,1 +1,1 @@
-[Return to README](WikiPage)
+[[Link Text|WikiPage]]
