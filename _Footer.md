@@ -1,1 +1,1 @@
-[Return to README](https://github.com/rickdevera/tenable_immersion_day_labs/blob/main/README.md)
+[Return to README](https://github.com/rickdevera/tenable_immersion_day_labs.wiki.git)
